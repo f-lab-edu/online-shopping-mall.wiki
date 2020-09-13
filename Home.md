@@ -1,1 +1,1 @@
-Welcome to the online-shopping-mall wiki!
+프로젝트 설정 및 기술 이슈에 관하여 정리
